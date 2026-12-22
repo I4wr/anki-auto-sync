@@ -1,0 +1,8 @@
+{
+  "sync_interval_minutes": 15,
+  "sync_after_review": true,
+  "minimum_seconds_between_syncs": 120,
+  "hide_sync_window": true,
+  "show_finished_tooltip": false,
+  "verbose": false
+}
